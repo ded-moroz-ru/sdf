@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Политех</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=7">
+</head>
+<body>
+<div id="game">
+  <div id="bg"></div><div id="bg2"></div><div id="vig"></div>
+  <div id="stage"></div>
+  <div id="choices"></div>
+  <div id="dlg" class="hide"><img id="port" class="hide" alt=""><div id="who"></div><div id="txt"></div><div id="arrow">▼</div></div>
+  <div id="bar" class="hide">
+    <button id="bUI">Скрыть</button><button id="bLog">Лог</button><button id="bSave">Сохранить</button><button id="bLoad">Загрузить</button><button id="bSet">Настройки</button>
+  </div>
+  <div id="logp" class="hide"></div>
+  <div id="phone" class="hide"><div class="pbar"><svg class="logo" viewBox="0 0 48 48"><defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5bb8f0"/><stop offset="1" stop-color="#2b6fd6"/></linearGradient></defs><circle cx="24" cy="24" r="23" fill="url(#tg)"/><path d="M11 19h24l-2.5 11h-19z" fill="#c68a4a" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/><path d="M35 24l8-6" stroke="#fff" stroke-width="2" stroke-linecap="round"/><g fill="#ffffff33" stroke="#fff" stroke-width="1.6"><circle cx="17" cy="34" r="4.5"/><circle cx="30" cy="34" r="4.5"/></g><path d="M17 29.5v9M12.5 34h9M30 29.5v9M25.5 34h9" stroke="#fff" stroke-width="1"/></svg><div><b>Телега</b><small>СА-423/1 · Сисадмины · 25 участников</small></div></div><div id="pmsgs"></div></div>
+  <div id="set" class="hide"><h2>Настройки</h2>
+    <div class="row"><span>Пропуск диалога по Ctrl (зажать)</span><button class="chip" id="oSkip">Выкл</button></div>
+    <div class="row"><span>Скорость текста</span><button class="chip" id="oSpd">Медленно</button></div>
+    <p class="hint">Скрыть интерфейс: кнопка «Скрыть», клавиша H или правая кнопка мыши.</p>
+    <button class="btn" id="sBack">Назад</button></div>
+  <div id="endc" class="hide"><div class="e1">Глава I</div><h2>Первый день</h2><div class="line"></div><div class="e3">Продолжение следует<span>…</span></div><div class="e4">нажмите, чтобы вернуться в меню</div></div>
+  <div id="gal" class="hide"></div><div id="pv" class="hide"></div>
+  <div id="title"><div id="tbg"></div>
+    <h1>Политех</h1>
+    <p>Визуальная новелла · глава 1</p>
+    <input id="name" maxlength="16" placeholder="Имя героя" aria-label="Имя героя">
+    <div id="gender"><button class="chip on" data-g="m">Он</button><button class="chip" data-g="f">Она</button></div>
+    <button class="btn" id="bNew">Новая игра</button>
+    <button class="btn" id="bCont">Продолжить</button>
+    <button class="btn" id="bGal">Иллюстрации</button>
+    <button class="btn" id="bSetT">Настройки</button>
+  </div>
+</div>
+<script src="story.js?v=7"></script>
+<script src="game.js?v=7"></script>
+</body>
+</html>
